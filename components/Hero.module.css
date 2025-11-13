@@ -1,0 +1,84 @@
+.hero {
+  display: grid;
+  gap: 1.4rem;
+  padding: 3.6rem 2.4rem 3rem;
+  border-radius: var(--radius-lg);
+  background: radial-gradient(circle at top left, rgba(49, 67, 117, 0.45), rgba(11, 16, 24, 0.94));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(90, 108, 255, 0.2), transparent 55%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.label {
+  width: fit-content;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(11, 16, 24, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  color: rgba(245, 247, 251, 0.65);
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  line-height: 1.1;
+  max-width: 720px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: rgba(245, 247, 251, 0.82);
+  max-width: 560px;
+}
+
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 1rem;
+}
+
+.metric {
+  min-width: 160px;
+  padding: 1rem 1.2rem;
+  border-radius: var(--radius-md);
+  background: rgba(6, 9, 15, 0.52);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  gap: 0.35rem;
+}
+
+.metricLabel {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(245, 247, 251, 0.6);
+}
+
+.metricValue {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.metricSubtitle {
+  font-size: 0.92rem;
+  color: rgba(245, 247, 251, 0.7);
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 2.8rem 1.6rem 2.4rem;
+  }
+}

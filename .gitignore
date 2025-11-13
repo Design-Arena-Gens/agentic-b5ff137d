@@ -915,3 +915,17 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# --- Project overrides (AI generated) ---
+!package.json
+!package-lock.json
+!tsconfig.json
+!.eslintrc.json
+!next.config.mjs
+!next-env.d.ts
+!data/
+!app/**
+!components/**
+!data/**
+!public/
+!public/**
